@@ -1,0 +1,17 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-war" name="unnamed">
+    <output-path>$PROJECT_DIR$/out/artifacts/unnamed</output-path>
+    <root id="root">
+      <element id="directory" name="WEB-INF">
+        <element id="directory" name="classes">
+          <element id="module-output" name="HSTA" />
+        </element>
+        <element id="directory" name="lib">
+          <element id="file-copy" path="D:/mysql-connector-j-9.6.0/mysql-connector-j-9.6.0.jar" />
+          <element id="file-copy" path="D:/jstl-1.2.jar" />
+        </element>
+      </element>
+      <element id="javaee-facet-resources" facet="HSTA/web/Web" />
+    </root>
+  </artifact>
+</component>
