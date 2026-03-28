@@ -1,0 +1,14 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+bin/
+
+# Java and Tomcat
+*.class
+*.war
+*.log
+WEB-INF/lib/*.jar
+# Note: Keep the libraries if you want them in the repo, but often they are not.
+# Given this is a viva project, maybe the user wants them. I'll leave them out for now.
+# and only exclude the artifacts.
